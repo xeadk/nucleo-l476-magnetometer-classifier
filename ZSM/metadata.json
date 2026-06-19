@@ -1,0 +1,91 @@
+{
+    "accelerators": [],
+    "algorithm_type": "on_board_training",
+    "commit": "HEAD",
+    "compilation_date": "2026-05-14T12:59:19.660788",
+    "compilation_flags": {
+        "float_abi": "hard",
+        "fshort_enums": true,
+        "short_wchar": false
+    },
+    "compilation_str": "{'compilation_dict':{'request_type':'library','api':{'env':'PROD','version':'v3'},'version':{'web_api':{'env':'PROD','version':'v3'},'local_api':{'version':'2026.03.05.0','platform':'win64'},'studio':'5.1.1'},'compilation_flags':{'float_abi':'hard','short_wchar':false,'fshort_enums':true,'use_knowledge':false},'mcu':'cortex-m4_st_stm32l4_nucleo-l476rg','sensor':'','accelerators':[],'request_origin':'manual','algorithm_type':'on_board_training','lib_version':'v3_3938dd5','info':{'progression':{'evals_done':23846,'optimization_progress':1.0,'elapsed_time':7274,'cpu_info':{'cpu_nb_cores':8,'cpu_nb_cores_for_optimization':5},'state':'finished'},'max_ram':128000,'max_flash':1024000,'optimization_global_id':'36e7c71d11c66d7dc5e5a6ae8f8db5bb','version':{'local_api':'2026.03.05.0','studio':'5.1.1'},'creation_date':'2026-05-07T14:49:39+00:00'},'class_names':'nominal,anomaly','results':[{'result_id':44,'combination':{'type':'anomaly_detection','name':'ZSM','params':{'z_mean_factor':0.97,'z_max_factor':0.9,'threshold_ratio':1.47,'z_score_norm':'abs','tmp_dir_path':null},'preprocessing_chain':[{'pooling':{'strategy':'discard_last','output_percentage':29}}]},'model':null,'performance':{'performance':{'score':1.0,'main_kpi':1.0},'memory_usage':{'estimated_ram':2140,'estimated_flash':1424,'estimated_flash_knowledge':null}},'learning_min_lines':12,'knowledge':'eNqtVlnPo1gO_Sut73kosS8jzQMBEpZAAiFsrRYiQMJ62S5r6fvvk6TUVT3d1Q8tzX3zsX3se42Nv360fdr2TZwOQw4eH__-5devH23TVN-Erx85aEcYJnmdgiFvwBsD4RDVbZUOT4nk_vXLE7inERz7N4Kj6BuKswiAtHpBxOcTaUb4T6ko9qdMcQNgusCnCMaqegID7COYPtYn8pHkQxz1SVhFA_z4EbZN-zgFMHqkrxS5z8_fnrq6SdLqnceQP0BUhVUKvt_gj4kST_nbSwz59mLAGPIV92UA8ymHr9DYl5cbzJ65Z02VhM-c8uaNkwz6OjhLYyiOc9TTbAvrNHpeNoph0z-N0C_cT42i5Y82LPc-DI1RLEbi2A-iH2HrHHxP5q_KaHm96-_KJ_ufHYmf695-GIq-tU_LvH4_V9SD55cSxlH1Lg_-dh3ipk9D0PT1qyDRbXjV4X9swxjA3yv-yvBdgySC0ctBJgeFF9ImPJRCuLpnF82uV-ty4FeQHBio6O1e0ZvmsZXnXLZVV2QlCiFX1WwPSr5vJbPqrMxSpWQ4DBJfGkYceZaUHWm3eSg1rOpLULYjKAPvMtTJITrCnVjWx34TNwiTOzKFYZggBSnqpmuz4lF2T6Z7cqUTamyl0cziCpDAzO6uL44KFfJjoqtYyOgmal8EyW4ZXLaMB-cMKKX4AX6jlhbRcDR-3MTNXwQam4ctYBi-rbBxNMpNdMrQyqXwbvm4AMPdOFwNFeVIRa05j7LPpu5WN4rnGP-e8RSbBSx7zWTJu8UD6Z5hwhq3ZZ-08S0rzgkrXQLKZsFjI2u5rpd2hsTB2-vz9R4CXPImn7k5OL9Y01HSG-52Xr11OKjzmWhz_o6CpUHumjrXdFAQ1iCqXIsWJ8x01UuhC7S0rWTSx1darDaP34bCTg_9TnG1MfEHnkH3QoaxCPQduR5QXTAi_zavg2CLRYdCIQ9LHEgr6lM3fHPiYcl8JM74YCX6XWZFyOYOGmMUMTqa-u0sjnGspYSzqNTVJaS4PKTZfLhluD3KfcMBP2aREygfiUs9mMSQFFbw-5OkrwDroI-kc1YwLiJ31IhN4nhQd9dbU-KXpFkvviqtNtabHY1d1ia6FubSRA_idLoYkHX3Oz1fneFBO1Z9PXMPMxG5mVK0eLUSYJ2uHDqZYV7t9v5JIEsM9qu4G6eWK2FzF5jjEPSBepVpvTWkyrS95DHQ675lVTdD7WpPwk45c1KrVETqDbvR18bZpMjcc7zxpisluJ99ZWUChYYo1Fhz1AId0SMJnFfSoNoRcc4SwAL_iMitXZIBfj6FrLxNgXK_PQSe5__z6rYEru1rTn3cqyaCBP7Chix6Y78-h9dv7zFaP4f_MKRJCMa6XcOo76PXIIP9mH6-x2ry9405e7sUnfWYF3k2oO11L1FFkGXbYU7dtSQQgjhiieZ4WYqNaA3QGub14GSbfKZb5gE5M4YF2vZ-pMsdu26cJzqYhdGE7Jyu8I4emhg7t6ybm-OGmHSmk6iWhoerZhDtZSSdes36RD_1HtmGZKnqbC0vPoUFk5g1konessGtPBFZtfq2BylTrVqbdJd1zgPt-S9RS7ZQ8jiLFxqWGQNjRg-wZr-lx5Z0Dr7lZ6cHguzk3sTDvY3pTCh51TTNk0cEem6eVe8kk8yV6uGiJrPgJmw7uIttTpSBx87R1I_53odNbHeLJJb-oBUOdQ5O6_5aL2nRV5UUOlKb5xWwBjUeT8VotyLWsJk9Zmf_LETCFZvJpnfVPiM9EUw362rUhhzG8Zy3WMf3duSsomh7lbuhGyvBE2Ufo-WqT83EDxWh1mus3Sru1BwETjyiHOg16h6t1qIdnMySuhxJOdWkDevq2B2pOKtQs1W58dMlF4RVJ3WhUrqC44EUxxHF7EmQz2BjvPOJQuz42Qem78LFQg1MaQ9NUx4FwR0ximET-9CIjWddVd2QNQyo43YpGaplJJx9XIzqWjfe2rUOwhWU_9BGO9JCWQnI-6k1DLMqCbbIu514sbO7oEm5RqlzEXgBS2DKgaFyFhmA2tNe70Cd1jrjso-wkrIyX9PmEk3DM5DDXt0zRNhS4BAVx6Nro8LMXTCvMEQ08uPgaKOX2yHlIiWM7oxvkmMhlGKsihIB3amObJ9c2M6XJVKkkH14X8gkAF5ZyusumxQ6WfNz5uozAKKyDXp3pIPOYrpm7DpAXsIMBFQyGVHCZkXBTeY22XYV-c8Oi8ygm-q6YqNBjQKN7ybzPuUgafowMHXYHpFbMAbihGL7q04uMT3LrM7fZXvklVdf__8a-89rwbcl5bmlkCTB4BTFUhzB_nULeG8AX1gMpzmcJnEcwziM_EEXT9_2GJYkWIIjUZqjmWdDf-d565kvBEVRDIExDEEwNEm_9pz6m45kPj__C1vreJE=','knowledge_dat':null,'commit_tag_used':'v3_3938dd5'}],'data':{'nb_cols':600,'nb_lines':[[{'file_type':'nominal','nb_lines':98},{'file_type':'anomaly','nb_lines':100}]]},'toolchain_type':'gcc','only_emulators':false},'sign':146036,'license_key':'***'}",
+    "compile_emulators": true,
+    "compile_library": true,
+    "data": {
+        "nb_cols": 600,
+        "nb_lines": [
+            [
+                {
+                    "file_type": "nominal",
+                    "nb_lines": 98
+                },
+                {
+                    "file_type": "anomaly",
+                    "nb_lines": 100
+                }
+            ]
+        ]
+    },
+    "learning_min_lines": 12,
+    "lib_limited": false,
+    "library_id": "6a05c7273f432e20b3e4af65",
+    "library_md5sum": "cc183b6e7c8d63886add02bbcf6337eb",
+    "mcu": "cortex-m4_st_stm32l4_nucleo-l476rg",
+    "mcu_cpn": "NUCLEO-L476RG",
+    "mcu_display_name": "NUCLEO-L476RG - STMicroelectronics",
+    "mcu_family": "STM32L4 Series",
+    "mcu_group": "demo",
+    "mcu_type": "cortex-m4",
+    "mcu_vendor": "STMicroelectronics",
+    "optimization_info": {
+        "creation_date": "2026-05-07T14:49:39+00:00",
+        "max_flash": 1024000,
+        "max_ram": 128000,
+        "optimization_global_id": "36e7c71d11c66d7dc5e5a6ae8f8db5bb",
+        "progression": {
+            "cpu_info": {
+                "cpu_nb_cores": 8,
+                "cpu_nb_cores_for_optimization": 5
+            },
+            "elapsed_time": 7274,
+            "evals_done": 23846,
+            "optimization_progress": 1.0,
+            "state": "finished"
+        },
+        "version": {
+            "local_api": "2026.03.05.0",
+            "studio": "5.1.1"
+        }
+    },
+    "performance": {
+        "memory_usage": {
+            "estimated_flash": 1424,
+            "estimated_flash_knowledge": null,
+            "estimated_ram": 2140
+        },
+        "performance": {
+            "main_kpi": 1.0,
+            "score": 1.0
+        }
+    },
+    "request_type": "library",
+    "sensor": "",
+    "studio_info": {
+        "local_api": {
+            "platform": "win64",
+            "version": "2026.03.05.0"
+        },
+        "studio": "5.1.1",
+        "web_api": {
+            "env": "PROD",
+            "version": "v3"
+        }
+    },
+    "toolchain_version": "arm-none-eabi-gcc (Arm GNU Toolchain 13.2.rel1 (Build arm-13.7)) 13.2.1 20231009",
+    "user_info": {
+        "company": "Bialystok Univeristy Of Technology",
+        "email": "eadkv2@gmail.com",
+        "first_name": "Patryk",
+        "last_name": "G\u0105sowski"
+    }
+}

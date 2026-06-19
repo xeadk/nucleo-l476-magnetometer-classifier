@@ -1,0 +1,20 @@
+# Normalizacja koncow linii: w repo zawsze LF, lokalnie wg systemu.
+* text=auto eol=lf
+
+# Skrypty zalezne od konca linii
+*.sh  text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Pliki binarne – bez zadnej normalizacji
+*.pdf  binary
+*.a    binary
+*.dll  binary
+*.so   binary
+*.hex  binary
+*.elf  binary
+*.bin  binary
+*.jpg  binary
+*.jpeg binary
+*.png  binary
+*.docx binary

@@ -1,0 +1,44 @@
+# ───────────────────────── Build artifacts ─────────────────────────
+# Wyjscie CMake/Ninja (~36 MB) – generowane przy kazdej kompilacji
+build/
+
+# Wyjscie kompilacji STM32CubeIDE / Eclipse
+**/Debug/
+**/Release/
+
+# Pliki posrednie kompilatora
+*.o
+*.d
+*.elf
+*.map
+*.list
+
+# ──────────────────────────── Archiwa ──────────────────────────────
+*.zip
+*.7z
+*.rar
+
+# ───────────────────────────── Python ──────────────────────────────
+**/__pycache__/
+
+# ──────────── Wygenerowane raporty (regenerowalne skryptem) ─────────
+# Odtwarzalne przez tools/build_cls3_report.py – nie trzymamy w repo.
+outputs/
+
+# ───────────────── Wewnetrzne notatki robocze ──────────────────────
+# Zawieraly lokalne sciezki z innego komputera – nie publikujemy.
+AGENTS.md
+
+# ──────────── Konfiguracje debugowania (per-developer) ─────────────
+# Pliki .launch CubeIDE/Eclipse zawieraja absolutne sciezki konkretnego
+# komputera i nie powinny trafic do repo.
+*.launch
+
+# ─────────────────────────── OS / edytory ──────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+.idea/
+.vscode/

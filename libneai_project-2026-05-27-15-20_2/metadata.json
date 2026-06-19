@@ -1,0 +1,100 @@
+{
+    "accelerators": [],
+    "algorithm_type": "classifier",
+    "class_names": [
+        "stoi",
+        "odwrocona_syntetyczna",
+        "lezy_normalnie"
+    ],
+    "commit": "HEAD",
+    "compilation_date": "2026-05-27T18:04:32.814797",
+    "compilation_flags": {
+        "float_abi": "hard",
+        "fshort_enums": true,
+        "short_wchar": false
+    },
+    "compilation_str": "{'compilation_dict':{'request_type':'library','api':{'env':'PROD','version':'v3'},'version':{'web_api':{'env':'PROD','version':'v3'},'local_api':{'version':'2026.03.05.0','platform':'win64'},'studio':'5.1.1'},'compilation_flags':{'float_abi':'hard','short_wchar':false,'fshort_enums':true,'use_knowledge':false},'mcu':'cortex-m4_st_stm32l4_nucleo-l476rg','sensor':'','accelerators':[],'request_origin':'manual','algorithm_type':'classifier','lib_version':'v3_3938dd5','info':{'progression':{'evals_done':22053,'optimization_progress':1.0,'elapsed_time':16770,'cpu_info':{'cpu_nb_cores':8,'cpu_nb_cores_for_optimization':5},'state':'finished'},'max_ram':128000,'max_flash':1024000,'optimization_global_id':'424600d9838efb5e35e7c86944da9cf0','version':{'local_api':'2026.03.05.0','studio':'5.1.1'},'creation_date':'2026-05-27T13:22:57+00:00'},'class_names':'stoi,odwrocona_syntetyczna,lezy_normalnie','results':[{'result_id':44,'combination':{'type':'classification','name':'XGB','params':{'n_estimators':30,'learning_rate':0.25,'max_depth':5,'min_child_weight':1,'subsample':0.7999999999999999,'colsample_bytree':0.7999999999999999,'reg_lambda':0.0021703820480808668,'reg_alpha':0.10776339141530035,'gamma':0.15381427181251434,'base_score':0.5,'beta':5.0,'tmp_dir_path':null},'preprocessing_chain':[]},'model':null,'performance':{'performance':{'score':0.99,'main_kpi':1.0},'memory_usage':{'estimated_ram':16,'estimated_flash':5608,'estimated_flash_knowledge':null}},'learning_min_lines':null,'knowledge':'eNrtXO1uG7cSfZXCvxuD88UZ3lcpCsNNlNZAIheWi4s2yLvfw01ac7Vqreny10UMA5bW4mgOeTg8M7PSp5tfnw6_Pj2-PZxOD8efb_7z3Q8_fv_dzcfHd4cPePLp5vTw8_H-w92HwxFPuRT8893Dx8Px9PDYrwiePxx__e357vTwxwEX6vKS428f756fDocTrrQ_Lxxh9LRYCVz56f50uDu9fXzqo8qt9Rd9fcEPn27eP7zDA8LF51-eutnbVpafZlJdhfGfD4f3z19f9PTw8y_98ZfL9-_x8A3fls_ff_enqTf8l63-n5fhb8bxy5M_DZRbCi9kJqLqXK3yLoPlVlwqsRaJ2ipHG8zpX9Z0mYuvxnSwZRPBdV-0lAhRqVykFNk_WbWxNm-llYrfwZ79ZU7O1pHqi3EfbMdkrNKUqhRiK2oxA6orsVCfOm98cSFNbk0bfli81GLDslIZjBNNZi1I26y16pWEuexlLdfqolGDI4oWqq_TlmTEp1MXE-50P5hDigVV3z1ffTFBWfKgojqY4wEd9ZVsURoCAYkPWOuI1Sdj9VqamIcgZrBMgBqAKQYYpmrjUpYXe9JubUGrneVUmg5w2xhvy1y4ZK0qhxs1xd6pu_EaSFKw7YG4BI9rS5eZyzzCk8nwKlsj64SDZ_vDEHjhaqzWREzY0yGXbURbZ6P1ZlYFaIO06QS4rdZSWftZ7CUu7lSO22YdrlduCPsmA9wY4bbJYRd8DYBthSgK74xLi_jAKUpuYRRM7XXuymhMeOpqwhstmP5GtYRymzBb4AZ3ZRVYL8tGXRmVkdhsrMJasVUQNtY8-7dYFx3g2vmrK7lAo1zwMhJ3ADtKI4nZvIUGZIQlBHpn2RmWljNGIXgEkS64H12vE1dHOaQ0dzGhSqlhYxo45AgdE-aLFKuoQKdmkWWujtpIdTZYgd6shIO7C4cJ1BUO69pIgjhqzVJXR3WkPpm6EEVUBMK-1E63vbMHoDgmGSxRlRJ2BXNHNWRz1RDcgRDiCsVN0sXYhOnq4qowAq661yxzbdRGJpPBwi-tAdAQC-Y2A6ybY-76blVOiwUbtZHV2cxVJBvIRaVCD0bUvdMHrE0wf8peLcoVQddGMWRt7mpqYEeyNGqExFcmTFcFc8OhJh27NMvcOtquPB0rdhRmnQgs5hlgHUdWUwUxEYnob5M0H5azjoKoThZEyAJrrxWpE7bphAKKgPOt56H4wclir5cU6qiBaszGZ-RIjbERo4pPgGetRBfwiiyI0hrBR0HkNBusI6Mnp9J5VmagdchkUMSQhpaQrEbwURG5To60vCSh0KG1YJNS2zt9SPFAW0QhBlNEXg-0Pkogn1sggjcBOQq5F71OM2ExuTGkrffyWhOzdGLmoyKKyYoIeYU7ZCh8U6TFM9B2ZWXIbNW0phOzGBVRyGzmOohmosW8kvPuyWOPrv4CWYsj53uduTFKoKiT11KWupz24nw_DiZMl2CmsAeCkGqnY26Meigm6yEk2HjPitOgQMq0GWB7VwFbgE0COvfiYv5D16yNxtvsvhkj5DZmRdjtBY_diRlH36BgrpJyoyvquG2UQ22yHOLmjt2kWND-KxPmi52oV_jZal2doFdxt43iqMVstC0c6SI7JGnTOgMt9HKLqn3LejboUll1z8rs9hmCEmjb65MczES75693MpCCOv4Gv05dKqvuWZlcIuKKrYmcsxdMYkJxk0VYGXoBBGFs9nT_rKwaaGWyQMLGqvAQugFvXpQn4MVvbd4Eelcj8vRtq-ZvmU3fHkewwhZIQbTK7gkUo65AHMawOlcUxYh4hXBypQhsEzgCIdNl-AzJS2p90gh5QqPV6RJXMZhshbdOx6tc4WAs2fIEuDhEe_7XeueQ0vylWKGd3UYjBN7SK3fUG2mxu43GpeKwMcYUArBfoR0wQyNCnlwvAs-QOkJCVK3B7hNmDNNl6lC9hkM1H4FZV3hnqyUK7T3DUiHMETIn4O19USlRuIDAae2LM2GFd3ZDjRxTHL1vIow0x_ZOYG-5Ek4d7jpM_RoJISuJJJMrSIhFEhSF-l1sxvtr9b1vVRCVilph-hf3jmGaV4AnaybwtnoBWhG8deMJgPsdgNAReABEmqawrESTzG6skRWLRZ07ovB-DUwS_QgzrQrhWeiaW8hWMkknV5IIcRIbShwKIqjuP1V7DVmaUc8IPSJdfgD7V3hlNt4eentbGOoseAZeJHG9L1l6mdtaWkboSjTp7AZbl00FohXM8357w-4JLAymqBmWuNeYrgjCuhJKOrmkhCBnlZCRczRh2n9HDhCW3q3wrsCQpaQZbCvZZDwbrxeDhoh-P6pNSORKC-lboXdMIaHiqjYb2Uor2WSthPy5KHIbbdVsXej6lyADB3Rt1DQUW-Ga7M1W6sgmV5OWm4ywf_puCiu0HyGULzuSGkN8Car5-3dXWqlO1kp4w2auHXUtbYJ0KC6BONQDuiqnWxY461ZwZ7fbsEejOWRNr3nz7uwNMQnbPrTHOGz8a7RvXUmjOrmeBJlalpvlwF1TmsBfyCzvuT2kiHFeN9SVTvLJOgmZlvb3Fij-_kmGCXD7LeXWb2yvbf_deOX_y8ALp9_obbW_U_--_szBXIojSqlA_UeFZDeL3eldiQqpgiCorVVs55VW9DJCLgtkJPjLJ05khLyi-ezG8nIbClRsAd5ivB8xtHGvieMYd2u8u8oO_yyaspZ-bxymc_9BUr4Z-Gbgm4FvBr4ZGMKstl6F9HATR7L_TZ9MMdA_U_72w_3p9PD-4fD09TPep-f7p-e7l3z76XB4ebZ8Fvzu-NPT1w-ZL6O__nvxZxgtmdF0PrpmRvP56LYaTUnPl0bp1cM3ri99x6uHb3xfGnkvwznp_NIlu3r4xvml6XT18I3zSw_nZbhkOVMywzfOi2SGb5yXNek063zLDN84r5wZvnFe16yzpPMameEb540ywzfO25p1Nem8eWb4NtaUzPCN83XNOk86X2tm-Nb5lhm-cd7XrIuk826Z4RvnPTLDN87HmnUt6XxoZvjG-fDM8O0ZtWYdZc_XJqnxG_dbTY3f-n92yKZP2cIpA9tztljKwPakLWv6UfasJaKUgS0E0pSBLQRak5AkrXVKysAWAkvKwBYCnxFR0xBaysAWgnDKwBaCnDExe_qSRMrAFoJSysAWgp4xMXsGk3rKwAXZXFIGthDsjInZk5ispgxcgNBSBrYQ6hkTs-cxVUsZ2EKokTKwheBnTDw_F-k1CGeS5DUDWwguKQMXIJwlQSUNwf7ZwKurcCaMuKSTyLM0kLIQglMGthBCUgYuQDhbBU5DsJSBCxBqysAFCOuYyJKGECkDFyC0lIEthDOZypqF0ChlYAuhccrABQhnTLQ0BE0ZuADBUgYuQDhjYk1D8JSBCxAiZeAChDMmehLCl6-5vN7AtrRVKGVgW9w6y1g40hAkZeACBE0ZuADhjIktDaGmDFyA4CkDvJSp-zeVLheXryLts_jT4fm-l36WcveX1x_vP375plK83-PDDa4_vvvv0-Pbx-P93en34_Ph-fe3fxzvb5Yy-B-_3x0fnz7efzg-HG5-_Pz5f5eI7zw=','knowledge_dat':null,'commit_tag_used':'v3_3938dd5'}],'data':{'nb_cols':600,'nb_lines':[[{'file_type':'class','nb_lines':100},{'file_type':'class','nb_lines':100},{'file_type':'class','nb_lines':80}]]},'toolchain_type':'gcc','only_emulators':false},'sign':195587,'license_key':'***'}",
+    "compile_emulators": true,
+    "compile_library": true,
+    "data": {
+        "nb_cols": 600,
+        "nb_lines": [
+            [
+                {
+                    "file_type": "class",
+                    "nb_lines": 100
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 100
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 80
+                }
+            ]
+        ]
+    },
+    "learning_min_lines": null,
+    "lib_limited": false,
+    "library_id": "6a1732314fb558187becf1b5",
+    "library_md5sum": "0b77690a760dbcce7c1a51918e6b4dd8",
+    "mcu": "cortex-m4_st_stm32l4_nucleo-l476rg",
+    "mcu_cpn": "NUCLEO-L476RG",
+    "mcu_display_name": "NUCLEO-L476RG - STMicroelectronics",
+    "mcu_family": "STM32L4 Series",
+    "mcu_group": "demo",
+    "mcu_type": "cortex-m4",
+    "mcu_vendor": "STMicroelectronics",
+    "optimization_info": {
+        "creation_date": "2026-05-27T13:22:57+00:00",
+        "max_flash": 1024000,
+        "max_ram": 128000,
+        "optimization_global_id": "424600d9838efb5e35e7c86944da9cf0",
+        "progression": {
+            "cpu_info": {
+                "cpu_nb_cores": 8,
+                "cpu_nb_cores_for_optimization": 5
+            },
+            "elapsed_time": 16770,
+            "evals_done": 22053,
+            "optimization_progress": 1.0,
+            "state": "finished"
+        },
+        "version": {
+            "local_api": "2026.03.05.0",
+            "studio": "5.1.1"
+        }
+    },
+    "performance": {
+        "memory_usage": {
+            "estimated_flash": 5608,
+            "estimated_flash_knowledge": null,
+            "estimated_ram": 16
+        },
+        "performance": {
+            "main_kpi": 1.0,
+            "score": 0.99
+        }
+    },
+    "request_type": "library",
+    "sensor": "",
+    "studio_info": {
+        "local_api": {
+            "platform": "win64",
+            "version": "2026.03.05.0"
+        },
+        "studio": "5.1.1",
+        "web_api": {
+            "env": "PROD",
+            "version": "v3"
+        }
+    },
+    "toolchain_version": "arm-none-eabi-gcc (Arm GNU Toolchain 13.2.rel1 (Build arm-13.7)) 13.2.1 20231009",
+    "user_info": {
+        "company": "Bialystok Univeristy Of Technology",
+        "email": "eadkv2@gmail.com",
+        "first_name": "Patryk",
+        "last_name": "G\u0105sowski"
+    }
+}
